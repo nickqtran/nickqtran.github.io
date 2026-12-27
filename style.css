@@ -449,6 +449,20 @@ h2 {
     box-sizing: border-box;
 }
 
+.project-media {
+    min-width: 0;
+}
+
+.project-media iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 8px;
+}
+
 /* Project Images */
 
 .project-image {
@@ -478,6 +492,16 @@ h2 {
     width: 100%;
     height: 100%;
     border: none;
+}
+
+/* Project Disclaimer */
+
+.project-disclaimer {
+    font-size: 0.8rem;
+    color: #999;
+    font-style: italic;
+    margin-top: 12px;
+    line-height: 1.5;
 }
 
 /* Project Details Column */
